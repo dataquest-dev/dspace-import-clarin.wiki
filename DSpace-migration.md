@@ -72,5 +72,6 @@ Update `migration_const.py`
 
 ***
 9. Import data from the json files (python-api/data/*) into dspace database (CLARIN-DSpace7.*)
-- NOTE: database must be up to date (`dspace database migrate force` must be called in the `dspace/bin`)
+- **NOTE:** database must be up to date (`dspace database migrate force` must be called in the `dspace/bin`)
+- **NOTE:** dspace server must be running
 - From the `dspace-python-api` run command `python dspace_import.py`
