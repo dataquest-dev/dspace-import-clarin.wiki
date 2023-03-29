@@ -61,8 +61,8 @@ Update `const.py`
 - `be_location = "/server/"`
 
 Update `migration_const.py`
-- REPOSITORY_PATH = "<PROJECT_PATH>"
-- DATA_PATH = REPOSITORY_PATH + "data/"
+- `REPOSITORY_PATH = "<PROJECT_PATH>"`
+- `DATA_PATH = REPOSITORY_PATH + "data/"`
 
 ***
 8. Create JSON files from the database tables. (JSON files are stored in the `data` folder)
