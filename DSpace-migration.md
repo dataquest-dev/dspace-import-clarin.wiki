@@ -41,7 +41,8 @@
 ***
 7. Prepare `dspace-python-api` project for migration
 **IMPORTANT:** If `data` folder doesn't exist in the project, create it
-- Update `const.py`
+
+Update `const.py`
 - `user = "<ADMIN_NAME>"`
 - `password = "<ADMIN_PASSWORD>"`
 
