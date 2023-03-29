@@ -6,11 +6,9 @@
 1. Clone python-api: https://github.com/dataquest-dev/dspace-python-api
 
 ***
-
 2. Get database dump (old CLARIN-DSpace) and unzip it into the `<PSQL_PATH>/bin` (or wherever you want)
 
 ***
-
 3. Create CLARIN-DSpace5.* databases (dspace, utilities) from dump.
 > // clarin-dspace database
 > - `createdb --username=postgres --owner=dspace --encoding=UNICODE clarin-dspace` // create a clarin database with owner
@@ -25,7 +23,6 @@
 > - `psql -U postgres clarin-utilities < <UTILITIES_DUMP_FILE_PATH>`
 
 ***
-
 4. Recreate your local CLARIN-DSpace7.* database **NOTE: all data will be deleted**
 - Install again the database following the official tutorial steps: https://wiki.lyrasis.org/display/DSDOC7x/Installing+DSpace#InstallingDSpace-PostgreSQL11.x,12.xor13.x(withpgcryptoinstalled)
 - Or try to run these commands in the <PSQL_PATH>/bin:
@@ -36,9 +33,25 @@
 > - Run the database by the command: `pg_ctl start -D "<PSQL_PATH>\data\"`
 
 ***
-
 5. (Your DSpace project must be installed) Go to the `dspace/bin` and run the command `dspace database migrate force` // force because of local types
 
 ***
-
 6. Create an admin by running the command `dspace create-administrator` in the `dspace/bin`
+
+***
+7. Prepare `dspace-python-api` project for migration
+**IMPORTANT:** If `data` folder doesn't exist in the project, create it
+- Update const.py
+`user = "<ADMIN_NAME>"`
+`password = "<ADMIN_PASSWORD>"`
+
+`# http or https`
+`use_ssl = False`
+`host = "<YOUR_SERVER>" e.g., localhost`
+`# host = "dev-5.pc"`
+`fe_port = "<YOUR_FE_PORT>"`
+`# fe_port = ":4000"`
+`be_port = "<YOUR_BE_PORT>"`
+`# be_port = ":8080"`
+`be_location = "/server/"`
+`FILE_PATH = "<FULL_PATH_INTO_DATA_FOLDER>" // in the dspace-python-api`
