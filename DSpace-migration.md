@@ -61,7 +61,7 @@ Update `const.py`
 8. Create JSON files from the database tables. (JSON files are stored in the `data` folder)
 - Go to `dspace-python-api` in the cmd
 - Run `pip install -r requirements.txt`
-- Run `python data_migration.py` // NOTE there must exists data folder in the project structure
+- Run `python data_migration.py` with arguments for database connection (database, host, user, password) // NOTE there must exist data folder in the project structure
 
 ***
 9. Import data from the json files (python-api/data/*) into dspace database (CLARIN-DSpace7.*)
