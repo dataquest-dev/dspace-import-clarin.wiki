@@ -28,6 +28,10 @@
 - Or try to run these commands in the <PSQL_PATH>/bin:
 > - `createdb --username=postgres --owner=dspace --encoding=UNICODE dspace` // create database
 > - `psql --username=postgres dspace -c "CREATE EXTENSION pgcrypto;"` // Add pgcrypto extension
+> > If it throws warning that `-c` parameter was ignored, just write a `CREATE EXTENSION pgcrypto;` command in the database cmd.
+> > CREATE EXTENSION pgcrypto;
+![image](https://user-images.githubusercontent.com/90026355/228528044-f6ad178c-f525-4b15-b6cc-03d8d94c8ccc.png)
+ 
 
 > // Now the clarin database for DSpace7 should be created
 > - Run the database by the command: `pg_ctl start -D "<PSQL_PATH>\data\"`
