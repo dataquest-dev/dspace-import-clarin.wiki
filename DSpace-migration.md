@@ -41,17 +41,28 @@
 ***
 7. Prepare `dspace-python-api` project for migration
 **IMPORTANT:** If `data` folder doesn't exist in the project, create it
-- Update const.py
-`user = "<ADMIN_NAME>"`
-`password = "<ADMIN_PASSWORD>"`
+- Update `const.py`
+- `user = "<ADMIN_NAME>"`
+- `password = "<ADMIN_PASSWORD>"`
 
-`# http or https`
-`use_ssl = False`
-`host = "<YOUR_SERVER>" e.g., localhost`
-`# host = "dev-5.pc"`
-`fe_port = "<YOUR_FE_PORT>"`
-`# fe_port = ":4000"`
-`be_port = "<YOUR_BE_PORT>"`
-`# be_port = ":8080"`
-`be_location = "/server/"`
-`FILE_PATH = "<FULL_PATH_INTO_DATA_FOLDER>" // in the dspace-python-api`
+- `# http or https`
+- `use_ssl = False`
+- `host = "<YOUR_SERVER>" e.g., localhost`
+- `# host = "dev-5.pc"`
+- `fe_port = "<YOUR_FE_PORT>"`
+- `# fe_port = ":4000"`
+- `be_port = "<YOUR_BE_PORT>"`
+- `# be_port = ":8080"`
+- `be_location = "/server/"`
+- `FILE_PATH = "<FULL_PATH_INTO_DATA_FOLDER>" // data folder in the dspace-python-api`
+
+***
+8. Create JSON files from the database tables. (JSON files are stored in the `data` folder)
+- Go to `dspace-python-api` in the cmd
+- Run `pip install -r requirements.txt`
+- Run `python data_migration.py` // NOTE there must exists data folder in the project structure
+
+***
+9. Import data from the json files (python-api/data/*) into dspace database (CLARIN-DSpace7.*)
+- NOTE: database must be up to date (`dspace database migrate force` must be called in the `dspace/bin`)
+- From the `dspace-python-api` run command `python dspace_import.py`
