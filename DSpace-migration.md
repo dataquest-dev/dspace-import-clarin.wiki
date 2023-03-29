@@ -1,6 +1,6 @@
 # How to migrate CLARIN-DSpace5.* to CLARIN-DSpace7.*
 ### Prerequisites:
-- Working CLARIN-DSpace7.*. (database, solr, tomcat)
+- Installed CLARIN-DSpace7.*. with running (database, solr, tomcat)
 
 ### Steps:
 1. Clone python-api: https://github.com/dataquest-dev/dspace-python-api (branch `internal/data-migration-items` - it's still in progress)
