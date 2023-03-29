@@ -59,7 +59,10 @@ Update `const.py`
 - `be_port = "<YOUR_BE_PORT>"`
 - `# be_port = ":8080"`
 - `be_location = "/server/"`
-- `FILE_PATH = "<FULL_PATH_INTO_DATA_FOLDER>" // data folder in the dspace-python-api`
+
+Update `migration_const.py`
+- REPOSITORY_PATH = "<PROJECT_PATH>"
+- DATA_PATH = REPOSITORY_PATH + "data/"
 
 ***
 8. Create JSON files from the database tables. (JSON files are stored in the `data` folder)
