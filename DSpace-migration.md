@@ -3,7 +3,7 @@
 - Working CLARIN-DSpace7.*. (database, solr, tomcat)
 
 ### Steps:
-1. Clone python-api: https://github.com/dataquest-dev/dspace-python-api
+1. Clone python-api: https://github.com/dataquest-dev/dspace-python-api (branch `internal/data-migration-items` - it's still in progress)
 
 ***
 2. Get database dump (old CLARIN-DSpace) and unzip it into the `<PSQL_PATH>/bin` (or wherever you want)
