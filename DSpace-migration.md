@@ -68,7 +68,7 @@ Update `migration_const.py`
 8. Create JSON files from the database tables. **NOTE: You must do it for both databases `clarin-dspace` and `clarin-utilities`** (JSON files are stored in the `data` folder)
 - Go to `dspace-python-api` in the cmd
 - Run `pip install -r requirements.txt`
-- Run `python data_migration.py <DATABSE NAME> <HOST> postgres <PASSWORD FOR POSTGRES>` (arguments for database connection - database, host, user, password) for the BOTH databases // NOTE there must exist data folder in the project structure
+- Run `python data_migration.py <DATABSE NAME> <HOST> postgres <PASSWORD FOR POSTGRES>` e.g., `python data_migration.py clarin-dspace localhost postgres pass` (arguments for database connection - database, host, user, password) for the BOTH databases // NOTE there must exist data folder in the project structure
 
 ***
 9. Import data from the json files (python-api/data/*) into dspace database (CLARIN-DSpace7.*)
