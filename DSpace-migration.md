@@ -75,3 +75,6 @@ Update `migration_const.py`
 - **NOTE:** database must be up to date (`dspace database migrate force` must be called in the `dspace/bin`)
 - **NOTE:** dspace server must be running
 - From the `dspace-python-api` run command `python dspace_import.py`
+
+***
+10. Copy `assetstore` from dspace5 to dspace7 (for bitstream import)
