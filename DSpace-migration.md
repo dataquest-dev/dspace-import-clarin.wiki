@@ -38,7 +38,7 @@
 
 ***
 5. (Your DSpace project must be installed) Go to the `dspace/bin` and run the command `dspace database migrate force` // force because of local types
-**NOTE:** `dspace database migrate force` creates default data into database, which don't have to be in database dump
+**NOTE:** `dspace database migrate force` creates default database data that may be not in database dump, so after migration, some tables may have more data than the database dump. Data from database dump that already exists in database is not migrated.
 
 ***
 6. Create an admin by running the command `dspace create-administrator` in the `dspace/bin`
