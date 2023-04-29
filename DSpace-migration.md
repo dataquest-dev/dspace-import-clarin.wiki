@@ -81,6 +81,6 @@ Update `migration_const.py`
 - From the `dspace-python-api` run command `python dspace_import.py`
 
 ***
-Migration notes:
-- Table attribute `last_modified` depends on the time of import.
+**Migration notes:**
+- Table attribute `last_modified` depends on the import time.
 
