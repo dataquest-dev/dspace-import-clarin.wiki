@@ -38,6 +38,7 @@
 
 ***
 5. (Your DSpace project must be installed) Go to the `dspace/bin` and run the command `dspace database migrate force` // force because of local types
+Note: `dspace database migrate force` creates some default data into database, which don't have to be in database dump
 
 ***
 6. Create an admin by running the command `dspace create-administrator` in the `dspace/bin`
@@ -71,10 +72,15 @@ Update `migration_const.py`
 - Run `python data_migration.py <DATABSE NAME> <HOST> postgres <PASSWORD FOR POSTGRES>` e.g., `python data_migration.py clarin-dspace localhost postgres pass` (arguments for database connection - database, host, user, password) for the BOTH databases // NOTE there must exist data folder in the project structure
 
 ***
-9. Import data from the json files (python-api/data/*) into dspace database (CLARIN-DSpace7.*)
+9. Copy `assetstore` from dspace5 to dspace7 (for bitstream import)
+
+***
+10. Import data from the json files (python-api/data/*) into dspace database (CLARIN-DSpace7.*)
 - **NOTE:** database must be up to date (`dspace database migrate force` must be called in the `dspace/bin`)
 - **NOTE:** dspace server must be running
 - From the `dspace-python-api` run command `python dspace_import.py`
 
 ***
-10. Copy `assetstore` from dspace5 to dspace7 (for bitstream import)
+Migration notes:
+- Table attribute `last_modified` depends on the time of import.
+
