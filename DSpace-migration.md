@@ -82,5 +82,5 @@ Update `migration_const.py`
 
 ***
 **Migration notes:**
-- Table attribute `last_modified` depends on the import time.
+- The values of table attributes that describe the last modification time of dspace object (for example attribute `last_modified` in table `Item`) have a value that represents the time when that object was migrated and not the value from migrated database dump.
 
