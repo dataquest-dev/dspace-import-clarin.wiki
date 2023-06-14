@@ -1,3 +1,5 @@
+Note: check README.md for up-to-date instructions
+
 # How to migrate CLARIN-DSpace5.* to CLARIN-DSpace7.*
 ### Prerequisites:
 - Installed CLARIN-DSpace7.*. with running database, solr, tomcat
